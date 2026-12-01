@@ -1,0 +1,2 @@
+d "D:\sms_spam_detection\sms_spam_detection"
+>> & "C:\Users\Mridul\anaconda3\python.exe" -m streamlit run app.py
